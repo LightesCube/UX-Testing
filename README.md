@@ -2,6 +2,8 @@
 
 A Local Event Discovery Platform
 
+---
+
 ## Index
 
 1. [Introduction](#1-introduction)
@@ -20,6 +22,10 @@ A Local Event Discovery Platform
    - [Low-Fidelity Wireframes](#61-low-fidelity-wireframes)
 7. [Surface](#7-surface)
    - [High-Fidelity Interfaces](#71-high-fidelity-interfaces)
+8. [Validation & Testing](#8-validation--testing)
+9. [Role-Based Experience](#9-role-based-experience)
+10. [Accessibility & Inclusivity](#10-accessibility--inclusivity)
+11. [Roadmap & Next Steps](#11-roadmap--next-steps)
 
 ---
 
@@ -27,38 +33,39 @@ A Local Event Discovery Platform
 
 ### 1.1 The Problem
 
-People interested in cultural, recreational, or academic activities often miss events that match their interests because information is scattered across multiple sources, social media, outdated websites, or informal channels.  
-Meanwhile, local organizers struggle to promote their activities effectively due to limited marketing resources and the lack of accessible digital tools.
+People interested in cultural, recreational, or academic activities often miss events that match their interests because information is scattered across multiple sources—social media, outdated websites, or informal channels.  
+This lack of centralized information leads to an inefficient discovery experience and limits participation in local communities.  
+Meanwhile, local organizers struggle to promote their activities effectively due to limited marketing resources and the absence of accessible digital tools.
 
-**Pain points include**:
-
-- Overpaying for events that don't meet expectations
-- Poor promotion and visibility of local events
-- Lack of real-time updates or notifications
-- Limited social interaction with attendees
+**Pain points include:**
+- Overpaying for events that don’t meet expectations  
+- Poor promotion and low visibility for local activities  
+- Lack of real-time updates or notifications  
+- Limited interaction between attendees and organizers  
 
 ### 1.2 Our Solution
 
-Eventy was created to bridge that gap, connecting people with the experiences around them while giving visibility to local organizers.  
-The app brings together event information into one simple, location-based, and personalized platform that helps users easily discover, share, and attend activities that matter to them.
+Eventy was created to bridge that gap — connecting people with the experiences around them while giving visibility to local organizers.  
+Our app unifies event information into one **location-based, personalized, and accessible platform** that helps users easily discover, share, and attend activities that matter to them.  
 
-Key features:
+By making event discovery seamless and inclusive, Eventy strengthens community life and promotes local culture through meaningful shared experiences.
 
-- Interactive map showing nearby events
-- Personalized feed of events
-- Integrated calendar and reminders
-- Social sharing and attendee interaction
-- Organizer tools for event creation and promotion
-- Ticketing and registration for free or paid events
-- Accessibility features (high contrast, adjustable text, mobility-friendly filters)
+**Key features**
+- Interactive map showing nearby events  
+- Personalized feed and smart recommendations  
+- Integrated calendar and notifications  
+- Social sharing and attendee interaction  
+- Organizer tools for event creation and analytics  
+- Ticketing and registration (free or paid)  
+- Accessibility options (contrast, text size, mobility-friendly filters)  
 
 ---
 
 ## 2. Team & Roles
 
-- **Felipe Márquez** – Project Manager
-- **Diego Marillán** – Analyst & Presenter
-- **Francisco Cárdenas** – Designer
+- **Felipe Márquez** – Project Manager  
+- **Diego Marillán** – Analyst & Presenter  
+- **Francisco Cárdenas** – UX/UI Designer  
 
 ---
 
@@ -66,42 +73,44 @@ Key features:
 
 ### 3.1 Value Proposition Canvas
 
-**Customer Segments**
+Through the Value Proposition Canvas, we identified two key user groups: **attendees** and **organizers**.
 
-- **Attendees:** Discover events, stay informed, attend activities aligned with interests
-- **Organizers:** Publish events, attract attendees, collect feedback
+- **Attendees** feel frustrated because there is no centralized place to discover or follow the events they care about.  
+- **Organizers** face low engagement and scattered communication across multiple platforms, making it difficult to collect feedback and grow.
 
-**Gains & Pains**
+**Eventy bridges both sides** by simplifying discovery and participation for attendees, while enhancing management and visibility for organizers.
 
-- **Attendees:** Want clear, centralized information; struggle with scattered sources and missing events
-- **Organizers:** Struggle with engagement, marketing, and feedback analysis
-
-**Value Proposition**
-
-- **Pain Relievers:** Centralized information, intuitive interface, reminders, reviews & ratings, promotion tools
-- **Gain Creators:** Personalized recommendations, social interaction, calendar integration, higher visibility for local events
-- **Products & Services:** Organizer panel, event search, calendar integration, notifications, map and routing integration
+**Value Proposition Summary**
+- **Pain Relievers:** unified event feed, smart filters, reviews, notifications  
+- **Gain Creators:** personalized discovery, social tools, and analytics  
+- **Services:** event creation tools, validation system, and dynamic mapping  
 
 ![Value Proposition Canvas Placeholder](./assets/Value%20Proposition%20Canvas/Value%20Proposition%20Canvas%20v2.png)
 
+---
+
 ### 3.2 UX Personas
 
-- **Diego:** Student, limited budget, seeks free/low-cost local activities  
+- **Diego** – Student with limited budget, seeking free or low-cost events  
   ![UX Personas Placeholder](./assets/persona-ux/v2/1.png)
-- **Felipe:** Working professional seeking high-quality cultural/social experiences  
+- **Felipe** – Professional seeking premium cultural and social experiences  
   ![UX Personas Placeholder](./assets/persona-ux/v2/3.png)
-- **Valentina:** Organizer, aims for better visibility and engagement of her events  
+- **Valentina** – Organizer wanting better visibility and feedback  
   ![UX Personas Placeholder](./assets/persona-ux/v2/2.png)
+
+---
 
 ### 3.3 Benchmarking
 
 **Platforms analyzed:** Vesti, Ticketmaster, Fever, Eventrid
 
-**Insights:**
+**Insights**
+- Lack of local, geo-based discovery features  
+- Limited personalization and feedback options  
+- Focused mainly on large or capital-city events  
 
-- Gaps in local, geo-based event discovery
-- Limited social or calendar features in existing platforms
-- Opportunity for Eventy: regionally inclusive, personalized, and community-focused
+**Eventy’s opportunity:**  
+A regional, user-centered, and socially connected alternative for both attendees and organizers.
 
 ![Benchmarking Placeholder](./assets/Benchmark/Benchmark.png)
 
@@ -111,12 +120,12 @@ Key features:
 
 ### 4.1 Customer Journey Map
 
-Key stages:
-
-1. **Awareness:** Discover Eventy via social media/search
-2. **Consideration:** Explore events via map/list, apply filters
-3. **Decision:** Mark attendance, buy tickets, add to calendar
-4. **Loyalty & Advocacy:** Share events, follow organizers, leave feedback
+**Main Stages**
+1. **Awareness:** User discovers Eventy through ads or recommendations.  
+2. **Consideration:** Browses events via interactive map or list, applies filters.  
+3. **Decision:** Registers or buys a ticket; marks as “attending.”  
+4. **Experience:** Attends event, shares impressions, and leaves feedback.  
+5. **Advocacy:** Follows favorite organizers, recommends events to friends.
 
 ![Customer Journey Map Placeholder](./assets/Customer%20Journay%20Map/Customer%20Journey%20Map.jpeg)
 
@@ -126,10 +135,17 @@ Key stages:
 
 ### 5.1 Navigation Flow
 
-The navigation flow illustrates how users move through the core sections of Eventy, ensuring intuitive access to key functionalities such as event discovery, creation, and profile management.
-It provides a clear overview of the main user journeys and how different screens are connected to support a seamless experience.
+Eventy’s navigation focuses on simplicity and clarity, giving quick access to the core functionalities of discovering, creating, and managing events.
 
-Eventy’s main sections:
+**Main Sections**
+- **Events:** Browse via map or list, filter by date, location, or category.  
+- **Profile:** View past events, manage profile, or create new ones (for organizers).  
+- **Reviews:** Explore community-rated events, comment, and share feedback.  
+
+**Event Creation & Validation Flow**  
+Organizers can create new events through a guided form (title, date, description, price, location).  
+Before publication, the event passes through an **automated or manual validation** to ensure content accuracy and safety.  
+Once approved, it becomes visible on the public map and feed.
 
 ![Navigation Flow Placeholder](./assets/Navegation%20Diagram/Navegation%20Diagram%20Eventy-V2.png)
 
@@ -139,22 +155,18 @@ Eventy’s main sections:
 
 ### 6.1 Low-Fidelity Wireframes
 
-The low-fidelity wireframes represent the initial visual structure of Eventy, focusing on layout, information hierarchy, and core user flows.  
-They are used to validate usability and navigation before moving on to high-fidelity design stages, allowing quick iteration and feedback from early testing.
+Low-fidelity wireframes define layout, information hierarchy, and main interactions.  
+They validate the product’s usability and help iterate quickly before high-fidelity design.
 
-Key screens include:
+**Main Screens**
+- Home / Event Feed  
+- Map & List View  
+- Event Detail  
+- Organizer Dashboard  
+- Calendar & Notifications  
 
-- Home / Event Feed
-- Map View & List View
-- Event Detail Pages
-- Organizer Panel
-- Calendar & Notifications
-
-These early prototypes help ensure intuitive navigation and clear information flow before advancing to the final design phase.
-
-The complete set of low-fidelity wireframes can be found in the following links:
-
-- 📄 [PDF version](./docs/Wireframes.pdf)
+**Links**
+- 📄 [PDF version](./docs/Wireframes.pdf)  
 - 🎨 [View on Figma](https://www.figma.com/design/3WD7RXPMW6taBvm9YXsUaM/Wireframes?node-id=0-1&p=f&t=VNTLRqJD4CHRhR73-0)
 
 ---
@@ -163,18 +175,79 @@ The complete set of low-fidelity wireframes can be found in the following links:
 
 ### 7.1 High-Fidelity Interfaces
 
-The high-fidelity interfaces represent the final visual stage of Eventy’s design process, showcasing the complete look and feel of the platform.  
-These screens incorporate visual consistency, accessibility improvements, and interactive components based on the validated low-fidelity prototypes.  
-Their goal is to provide a realistic preview of the final user experience before implementation.
+High-fidelity interfaces showcase the final look and feel of Eventy, merging visual clarity, consistency, and interactivity.  
+Each screen reflects real navigation and design decisions derived from user feedback and early testing.
 
-Key screens include:
+**Main Screens**
+- **Home / Discovery:** featured events, categories, and search  
+- **Event Detail:** map integration, ticketing, reviews  
+- **Profile (User/Organizer):** attended or created events, analytics  
+- **Support & Help:** direct communication with Eventy team  
 
-- Home / Event Discovery: featured events, search, filters
-- Event Detail: detailed information, map integration, reviews, and ticketing
-- User / Organizer Profile: attended or created events, user reviews, personal data management
-- Support & Help: assistance and communication with the Eventy team
-
-The complete set of high-fidelity interfaces can be accessed through the following links:
-
-- 📄 [PDF version](./docs/Mock%20ups.pdf)
+**Links**
+- 📄 [PDF version](./docs/Mock%20ups.pdf)  
 - 🎨 [View on Figma](https://www.figma.com/design/hBHZViB4UoFl7QPvhv5x88/Mock-up?t=BEeUelzFHUvAH7xT-1)
+
+---
+
+## 8. Validation & Testing
+
+The design process included early validation sessions and usability testing to ensure clarity and alignment with user expectations.  
+**Five participants** (three attendees and two organizers) tested core flows such as discovering an event, buying a ticket, and submitting feedback.
+
+**Key Findings**
+- Map-based browsing felt intuitive and engaging.  
+- Organizers wanted clearer event validation and post-event feedback.  
+- Bottom navigation improved efficiency and orientation.  
+- Adjustments were made to spacing, button hierarchy, and color contrast.  
+
+This testing confirmed that Eventy’s design was functional, accessible, and ready for further iteration.
+
+---
+
+## 9. Role-Based Experience
+
+### Attendees
+- Discover nearby events via map and feed.  
+- Purchase tickets or RSVP easily.  
+- Share opinions and connect with other participants.  
+
+### Organizers
+- Create and manage events with guided forms.  
+- Monitor analytics: visits, attendance, ratings.  
+- Validate events and manage reputation through user feedback.  
+- Access personalized dashboards to optimize future events.  
+
+Eventy adapts its interface to each profile, ensuring that both attendees and organizers experience the platform in a way that fits their goals.
+
+---
+
+## 10. Accessibility & Inclusivity
+
+Accessibility was a core design principle throughout Eventy’s development.
+
+**Main accessibility features**
+- High contrast between text and background  
+- Adjustable font sizes for better readability  
+- Large touch targets on mobile devices  
+- Consistent iconography and labels  
+- Screen-reader friendly structure and hierarchy  
+
+These principles ensure that Eventy provides a usable and inclusive experience across devices and abilities.
+
+---
+
+## 11. Roadmap & Next Steps
+
+While the current prototype delivers the essential event discovery experience, future iterations will focus on deeper personalization and community features.
+
+**Next milestones**
+1. Event recommendation engine powered by user behavior and location.  
+2. Live chat and event community spaces.  
+3. Payment integration (Webpay / Stripe).  
+4. Dark mode and advanced accessibility settings.  
+5. Responsive web version for desktop organizers.  
+
+Eventy will continue evolving to connect people, culture, and experiences — strengthening local communities through thoughtful design and technology.
+
+---
